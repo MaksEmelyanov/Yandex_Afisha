@@ -72,6 +72,21 @@
 - **Продажи в выходные:** осенью продажи в выходные ниже, чем в будние — разработать специальные предложения для выходных дней.
 
 ---
+## Как запустить проект
+
+**Системные требования:** Python 3.9+, Jupyter Notebook, доступ к базе данных `data-analyst-afisha` (PostgreSQL).
+
+1. Склонируйте репозиторий:
+   ```bash
+   git clone https://github.com/MaksEmelyanov/Yandex_Afisha.git
+   ```
+2. Установите зависимости:
+   ```bash
+   pip install pandas numpy matplotlib seaborn scipy
+   ```
+3. Ноутбук загружен с сохранёнными выводами — его можно просто просмотреть на GitHub. Чтобы воспроизвести анализ локально, откройте `Yandex_Afisha_Python.ipynb` в Jupyter Notebook или Google Colab и выполните ячейки последовательно сверху вниз.
+4. SQL-запросы из `Yandex_Afisha.sql` выполняются в DBeaver или любом SQL-клиенте с подключением к базе.
+
 
 ## Состав репозитория
 - `Yandex_Afisha.sql` — SQL-запросы для подготовки данных (часть 1).
